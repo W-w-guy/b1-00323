@@ -1,0 +1,196 @@
+{
+ "shop": "晨枫咖啡（湖滨店）",
+ "currency": "CNY",
+ "categories": [
+  "咖啡",
+  "茶饮",
+  "烘焙",
+  "轻食",
+  "周边"
+ ],
+ "slot_label": "取餐时段",
+ "slots": [
+  "09:00-09:30",
+  "09:30-10:00",
+  "10:00-10:30",
+  "10:30-11:00",
+  "11:00-11:30",
+  "14:00-14:30",
+  "14:30-15:00",
+  "15:00-15:30"
+ ],
+ "dishes": [
+  {
+   "code": "CF-101",
+   "name": "美式咖啡",
+   "category": "咖啡",
+   "price_fen": 1800,
+   "sold_out": false
+  },
+  {
+   "code": "CF-102",
+   "name": "拿铁",
+   "category": "咖啡",
+   "price_fen": 2200,
+   "sold_out": false
+  },
+  {
+   "code": "CF-103",
+   "name": "生椰拿铁",
+   "category": "咖啡",
+   "price_fen": 2600,
+   "sold_out": false
+  },
+  {
+   "code": "CF-104",
+   "name": "澳白",
+   "category": "咖啡",
+   "price_fen": 2400,
+   "sold_out": false
+  },
+  {
+   "code": "CF-105",
+   "name": "冷萃",
+   "category": "咖啡",
+   "price_fen": 2500,
+   "sold_out": false
+  },
+  {
+   "code": "CF-106",
+   "name": "卡布奇诺",
+   "category": "咖啡",
+   "price_fen": 2300,
+   "sold_out": false
+  },
+  {
+   "code": "CF-107",
+   "name": "柠檬绿茶",
+   "category": "茶饮",
+   "price_fen": 1600,
+   "sold_out": false
+  },
+  {
+   "code": "CF-108",
+   "name": "茉香奶绿",
+   "category": "茶饮",
+   "price_fen": 1800,
+   "sold_out": false
+  },
+  {
+   "code": "CF-109",
+   "name": "乌龙茶",
+   "category": "茶饮",
+   "price_fen": 1500,
+   "sold_out": false
+  },
+  {
+   "code": "CF-110",
+   "name": "白桃乌龙",
+   "category": "茶饮",
+   "price_fen": 1900,
+   "sold_out": false
+  },
+  {
+   "code": "CF-111",
+   "name": "可颂",
+   "category": "烘焙",
+   "price_fen": 1500,
+   "sold_out": true
+  },
+  {
+   "code": "CF-112",
+   "name": "贝果",
+   "category": "烘焙",
+   "price_fen": 1800,
+   "sold_out": false
+  },
+  {
+   "code": "CF-113",
+   "name": "肉桂卷",
+   "category": "烘焙",
+   "price_fen": 1600,
+   "sold_out": true
+  },
+  {
+   "code": "CF-114",
+   "name": "蛋挞",
+   "category": "烘焙",
+   "price_fen": 1200,
+   "sold_out": false
+  },
+  {
+   "code": "CF-115",
+   "name": "吐司",
+   "category": "烘焙",
+   "price_fen": 1400,
+   "sold_out": false
+  },
+  {
+   "code": "CF-116",
+   "name": "曲奇",
+   "category": "烘焙",
+   "price_fen": 1000,
+   "sold_out": false
+  },
+  {
+   "code": "CF-117",
+   "name": "鸡胸沙拉",
+   "category": "轻食",
+   "price_fen": 3200,
+   "sold_out": false
+  },
+  {
+   "code": "CF-118",
+   "name": "金枪鱼三明治",
+   "category": "轻食",
+   "price_fen": 2400,
+   "sold_out": true
+  },
+  {
+   "code": "CF-119",
+   "name": "牛油果吐司",
+   "category": "轻食",
+   "price_fen": 2200,
+   "sold_out": false
+  },
+  {
+   "code": "CF-120",
+   "name": "酸奶杯",
+   "category": "轻食",
+   "price_fen": 1600,
+   "sold_out": false
+  },
+  {
+   "code": "CF-121",
+   "name": "咖啡豆",
+   "category": "周边",
+   "price_fen": 4800,
+   "sold_out": false
+  },
+  {
+   "code": "CF-122",
+   "name": "随行杯",
+   "category": "周边",
+   "price_fen": 6800,
+   "sold_out": false
+  },
+  {
+   "code": "CF-123",
+   "name": "挂耳包",
+   "category": "周边",
+   "price_fen": 2800,
+   "sold_out": false
+  },
+  {
+   "code": "CF-124",
+   "name": "帆布袋",
+   "category": "周边",
+   "price_fen": 3900,
+   "sold_out": false
+  }
+ ],
+ "full_reduction": {
+  "threshold_fen": 6000,
+  "cut_fen": 800
+ }
+}
